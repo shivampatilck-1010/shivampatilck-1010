@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi there, I'm Shivam 👋
 
-<!--
-**shivampatilck-1010/shivampatilck-1010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE (AI & ML) Student  
+Interested in Software Development & AI/ML  
+Learning, building, and exploring new technologies
 
-Here are some ideas to get you started:
+### Languages
+- Python
+- JavaScript
+- C/C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Web Development
+- HTML
+- CSS
+- React
+- Node.js
+
+### Databases & Tools
+- MongoDB
+- MySQL
+- Git
+- GitHub
+- VS Code
+
+---
+
+## Projects
+
+### 🌱 Smart Soil & Crop Health Monitoring System
+An IoT-based project for monitoring soil moisture, temperature, humidity, and plant health.
+
+### 💰 Rupee Tracker
+A web application for tracking and managing personal expenses.
+
+> More projects coming soon...
+
+---
+
+## 📚 Currently Learning
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Machine Learning
+- React & Backend Development
+
+---
+
+## Goals
+
+- Build real-world projects
+- Contribute to Open Source
+- Get an internship
+- Become a strong Software/AI Engineer
+
+---
+
+## Connect With Me
+- Email: shivampatilcka@gmail.com
+
+---
+
+⭐ Feel free to explore my repositories!
