@@ -40,42 +40,53 @@
 
 ---
 
-### 🛠️ Tech Stack & Skills
-
+<!-- Animated Tech Stack Header -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=1,11,21,31,41&height=60&section=header&text=🛠️%20Tech%20Stack%20%26%20Skills&fontSize=22&fontColor=ffffff&animation=twinkling" width="100%" />
 
-#### 💻 Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-</p>
+  <br/>
 
-#### 🌐 Web Development
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-</p>
+  <!-- Animated Tech Subtitle Typing -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=61AFEF&center=true&vCenter=true&width=500&lines=Languages%3A+Python%2C+JavaScript%2C+C%2FC%2B%2B;Web%3A+React.js%2C+Node.js%2C+Express%2C+HTML%2FCSS;Databases%3A+MongoDB%2C+MySQL;Tools%3A+Git%2C+GitHub%2C+VS+Code" alt="Tech typing" />
 
-#### 🗄️ Databases & Developer Tools
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
+  <br/><br/>
 
-#### ⚡ Interactive Skill Matrix
-<p>
+  <!-- Interactive Icon Grid (7 per line) -->
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,js,c,cpp,html,css,react,nodejs,mongodb,mysql,git,github,vscode" alt="Skills" />
+    <img src="https://skillicons.dev/icons?i=python,js,c,cpp,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode&perline=7" alt="Tech Skills Grid" />
   </a>
-</p>
+
+  <br/><br/>
+
+  <!-- Categorized Badge Cards with 3D Animated Icons -->
+  <table border="0" width="100%">
+    <tr>
+      <td align="center" width="33%" valign="top">
+        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="32" /><br/>
+        <b>Languages</b><br/><br/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /><br/>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /><br/>
+        <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" /><br/>
+        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+      </td>
+      <td align="center" width="33%" valign="top">
+        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="32" /><br/>
+        <b>Web Development</b><br/><br/>
+        <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" /><br/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /><br/>
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" /><br/>
+        <img src="https://img.shields.io/badge/HTML5%20%2F%20CSS3-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      </td>
+      <td align="center" width="33%" valign="top">
+        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Card%20File%20Box.png" width="32" /><br/>
+        <b>Databases & Tools</b><br/><br/>
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /><br/>
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /><br/>
+        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /><br/>
+        <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+      </td>
+    </tr>
+  </table>
 
 </div>
 
