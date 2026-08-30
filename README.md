@@ -1,14 +1,10 @@
 <div align="center">
 
-  <!-- Top Hero Banner -->
-  <a href="https://github.com/shivampatilck-1010">
-    <img src="assets/banner.jpg" alt="Profile Banner" width="100%" style="border-radius: 12px; max-height: 260px; object-fit: cover;" />
-  </a>
-
-  <br/><br/>
+  <!-- Animated Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21,31,41&height=180&section=header&text=Hi%20there,%20I'm%20Shivam%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Header Banner" width="100%" />
 
   <!-- Animated Typing SVG -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=550&lines=Hi+there%2C+I'm+Shivam+Patil+👋;CSE+(AI+%26+ML)+Student;Passionate+Software+%26+AI+Developer;Learning%2C+Building+%26+Exploring+Tech;Open+Source+Contributor+%26+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=500&lines=CSE+(AI+and+ML)+Student;Passionate+Software+Developer;Open+Source+Contributor" alt="Typing SVG" />
 
   <!-- Quick Badges & Profile Views -->
   <p align="center">
@@ -53,7 +49,7 @@
 
   <br/><br/>
 
-  <!-- Interactive Icon Grid (7 per line) -->
+  <!-- Interactive Icon Grid -->
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=python,js,c,cpp,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode&perline=7" alt="Tech Skills Grid" />
   </a>
@@ -99,7 +95,6 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/soil-project.jpg" alt="Soil Project Banner" width="100%" style="border-radius: 8px; max-height: 140px; object-fit: cover;" />
       <h3 align="center">🌱 Smart Soil & Crop Health Monitoring</h3>
       <p align="center">
         <img src="https://img.shields.io/badge/IoT-Sensor_Tech-34A853?style=flat-square" />
@@ -112,7 +107,6 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=600&q=80" alt="Rupee Tracker Banner" width="100%" style="border-radius: 8px; max-height: 140px; object-fit: cover;" />
       <h3 align="center">💰 Rupee Tracker</h3>
       <p align="center">
         <img src="https://img.shields.io/badge/React.js-Frontend-61DAFB?style=flat-square&logo=react" />
