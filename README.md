@@ -4,9 +4,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21,31,41&height=200&section=header&text=Hi%20there,%20I'm%20Shivam%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Header Banner" width="100%" />
 
   <!-- Animated Typing SVG -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=550&lines=🎓+CSE+(AI+%26+ML)+Student;💻+Passionate+Software+%26+AI+Developer;🚀+Learning%2C+Building+%26+Exploring+Tech;🌱+Open+Source+Contributor+%26+Builder" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=550&lines=CSE+(AI+%26+ML)+Student;Passionate+Software+%26+AI+Developer;Learning%2C+Building+%26+Exploring+Tech;Open+Source+Contributor+%26+Builder" alt="Typing SVG" />
 
   <!-- Quick Badges & Profile Views -->
   <p align="center">
@@ -126,10 +124,10 @@
   <table border="0">
     <tr>
       <td align="center" valign="middle">
-        <img src="https://github-readme-stats.vercel.app/api?username=shivampatilck-1010&show_icons=true&theme=tokyonight&hide_border=false&count_private=true" alt="Shivam's GitHub Stats" height="175" />
+        <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=shivampatilck-1010&show_icons=true&theme=tokyonight&hide_border=false&count_private=true" alt="Shivam's GitHub Stats" height="175" />
       </td>
       <td align="center" valign="middle">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivampatilck-1010&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages" height="175" />
+        <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=shivampatilck-1010&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages" height="175" />
       </td>
     </tr>
     <tr>
