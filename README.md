@@ -40,11 +40,9 @@
 
 ---
 
-<!-- Animated Tech Stack Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=1,11,21,31,41&height=60&section=header&text=🛠️%20Tech%20Stack%20%26%20Skills&fontSize=22&fontColor=ffffff&animation=twinkling" width="100%" />
+### 🛠️ Tech Stack & Skills
 
-  <br/>
+<div align="center">
 
   <!-- Animated Tech Subtitle Typing -->
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=61AFEF&center=true&vCenter=true&width=500&lines=Languages%3A+Python%2C+JavaScript%2C+C%2FC%2B%2B;Web%3A+React.js%2C+Node.js%2C+Express%2C+HTML%2FCSS;Databases%3A+MongoDB%2C+MySQL;Tools%3A+Git%2C+GitHub%2C+VS+Code" alt="Tech typing" />
