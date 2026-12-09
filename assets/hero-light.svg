@@ -16,7 +16,7 @@
     }
     .headline {
       font-family: "Times New Roman", Times, Georgia, serif;
-      font-size: 46px;
+      font-size: 45px;
       font-weight: 400;
       letter-spacing: -0.6px;
       fill: #141413;
@@ -41,7 +41,7 @@
       stroke: #FF9472;
       stroke-width: 2.8;
       stroke-linecap: round;
-      stroke-dasharray: 110 520;
+      stroke-dasharray: 110 540;
       animation: sweepLine 3.6s ease-in-out infinite;
     }
     .pulse-dot {
@@ -59,7 +59,7 @@
       0% { stroke-dashoffset: 110; opacity: 0.2; }
       20% { opacity: 1; }
       80% { opacity: 1; }
-      100% { stroke-dashoffset: -560; opacity: 0.2; }
+      100% { stroke-dashoffset: -580; opacity: 0.2; }
     }
     @keyframes pulseDot {
       0%, 100% { opacity: 1; }
@@ -79,25 +79,25 @@
 
   <!-- Top editorial status bar -->
   <circle class="pulse-dot" cx="48" cy="40" r="4" />
-  <text class="eyebrow" x="62" y="44">SHIVAM PATIL  ·  LPU CSE (AI &amp; ML)</text>
-  <text class="tag" x="756" y="44" text-anchor="end">INDIA  ·  OPEN TO INTERNSHIPS</text>
+  <text class="eyebrow" x="62" y="44">SHIVAM PATIL  ·  B.TECH CSE (AI &amp; ML)</text>
+  <text class="tag" x="756" y="44" text-anchor="end">LPU · INDIA</text>
   <line x1="44" y1="62" x2="756" y2="62" stroke="#E5E0D6" stroke-width="1" />
 
   <!-- Editorial Serif Headline -->
   <g class="gentle-float">
-    <text class="headline" x="44" y="118">I build practical software — from</text>
+    <text class="headline" x="44" y="118">Hi, I'm Shivam Patil — building</text>
     <text class="headline" x="44" y="170">
-      <tspan class="italic-phrase">browser compilers and AI agents</tspan>
+      <tspan class="italic-phrase">cloud IDEs, AI agent workspaces,</tspan>
     </text>
-    <line class="underline-base" x1="44" y1="183" x2="628" y2="183" />
-    <line class="underline-sweep" x1="44" y1="183" x2="628" y2="183" />
-    <text class="headline" x="44" y="224">to low-power edge vision</text>
-    <text class="headline" x="44" y="276">hardware.<tspan class="cursor-blink">_</tspan></text>
+    <line class="underline-base" x1="44" y1="183" x2="626" y2="183" />
+    <line class="underline-sweep" x1="44" y1="183" x2="626" y2="183" />
+    <text class="headline" x="44" y="224">and full-stack software across</text>
+    <text class="headline" x="44" y="276">TypeScript, Python, and C++.<tspan class="cursor-blink">_</tspan></text>
   </g>
 
   <!-- Clean Sans-Serif Body -->
   <text class="body" x="44" y="322">I'm a Computer Science Engineering student at Lovely Professional University</text>
-  <text class="body" x="44" y="346">focusing on AI, systems programming, and full-stack web engineering. My work</text>
-  <text class="body" x="44" y="370">moves between high-level cloud applications in Next.js and Python, low-level</text>
-  <text class="body" x="44" y="394">C++17 data structures, and quantized neural networks engineered to run offline.</text>
+  <text class="body" x="44" y="346">building developer tools and applied AI systems. From Cortex—a 16-language</text>
+  <text class="body" x="44" y="370">cloud IDE with browser-local WebGPU AI—to multi-provider AI agents, OLS/NLP</text>
+  <text class="body" x="44" y="394">engines in Python, C++17 systems, and document-verification workflows.</text>
 </svg>
