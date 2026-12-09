@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 168" width="800" height="168" role="img" aria-label="Core Tech Stack and Tooling">
+  <defs>
+    <clipPath id="clipStack">
+      <rect x="2" y="56" width="796" height="104" rx="10" />
+    </clipPath>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#111214" stop-opacity="1" />
+      <stop offset="100%" stop-color="#111214" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#111214" stop-opacity="0" />
+      <stop offset="100%" stop-color="#111214" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+  <style>
+    .bg { fill: #111214; stroke: #262930; stroke-width: 1.2; }
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      fill: #9A968E;
+      font-weight: 600;
+    }
+    .tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10.5px;
+      letter-spacing: 1px;
+      fill: #7B776F;
+    }
+    .row1 { animation: scrollLeft 28s linear infinite; }
+    .row2 { animation: scrollRight 32s linear infinite; }
+    @keyframes scrollLeft {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-797px); }
+    }
+    @keyframes scrollRight {
+      0% { transform: translateX(-1070px); }
+      100% { transform: translateX(0px); }
+    }
+  </style>
+
+  <rect class="bg" x="1" y="1" width="798" height="166" rx="14" />
+
+  <circle cx="48" cy="30" r="3.5" fill="#E0603A" />
+  <text class="eyebrow" x="62" y="34">CORE STACK &amp; TOOLING</text>
+  <text class="tag" x="756" y="34" text-anchor="end">LANGUAGES · EDGE · AI</text>
+  <line x1="44" y1="50" x2="756" y2="50" stroke="#22252B" stroke-width="1" />
+
+  <g clip-path="url(#clipStack)">
+    <g class="row1">
+      <g transform="translate(0,0)">
+        <g transform="translate(0,68)"><rect width="118" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#3178C6" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">TypeScript</text></g>
+        <g transform="translate(130,68)"><rect width="118" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#A8A49B" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Next.js 15</text></g>
+        <g transform="translate(260,68)"><rect width="103" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#61DAFB" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">React 19</text></g>
+        <g transform="translate(375,68)"><rect width="88" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#3776AB" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Python</text></g>
+        <g transform="translate(475,68)"><rect width="84" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#659AD2" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">C++17</text></g>
+        <g transform="translate(571,68)"><rect width="118" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#F7DF1E" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">JavaScript</text></g>
+        <g transform="translate(701,68)"><rect width="84" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#E0603A" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">SQL</text></g>
+      </g>
+      <g transform="translate(797,0)">
+        <g transform="translate(0,68)"><rect width="118" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#3178C6" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">TypeScript</text></g>
+        <g transform="translate(130,68)"><rect width="118" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#A8A49B" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Next.js 15</text></g>
+        <g transform="translate(260,68)"><rect width="103" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#61DAFB" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">React 19</text></g>
+        <g transform="translate(375,68)"><rect width="88" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#3776AB" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Python</text></g>
+        <g transform="translate(475,68)"><rect width="84" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#659AD2" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">C++17</text></g>
+        <g transform="translate(571,68)"><rect width="118" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#F7DF1E" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">JavaScript</text></g>
+        <g transform="translate(701,68)"><rect width="84" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#E0603A" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">SQL</text></g>
+      </g>
+    </g>
+    <g class="row2">
+      <g transform="translate(0,0)">
+        <g transform="translate(0,114)"><rect width="179" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#F38020" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Cloudflare Workers</text></g>
+        <g transform="translate(191,114)"><rect width="194" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#E0603A" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">D1 &amp; Durable Objects</text></g>
+        <g transform="translate(397,114)"><rect width="164" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#A78BFA" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">WebGPU / WASM AI</text></g>
+        <g transform="translate(573,114)"><rect width="95" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#5FA04E" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Node.js</text></g>
+        <g transform="translate(680,114)"><rect width="88" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#2496ED" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Docker</text></g>
+        <g transform="translate(780,114)"><rect width="133" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#34D399" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Yjs / WebRTC</text></g>
+        <g transform="translate(925,114)"><rect width="133" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#F05032" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Git &amp; GitHub</text></g>
+      </g>
+      <g transform="translate(1070,0)">
+        <g transform="translate(0,114)"><rect width="179" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#F38020" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Cloudflare Workers</text></g>
+        <g transform="translate(191,114)"><rect width="194" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#E0603A" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">D1 &amp; Durable Objects</text></g>
+        <g transform="translate(397,114)"><rect width="164" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#A78BFA" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">WebGPU / WASM AI</text></g>
+        <g transform="translate(573,114)"><rect width="95" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#5FA04E" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Node.js</text></g>
+        <g transform="translate(680,114)"><rect width="88" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#2496ED" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Docker</text></g>
+        <g transform="translate(780,114)"><rect width="133" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#34D399" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Yjs / WebRTC</text></g>
+        <g transform="translate(925,114)"><rect width="133" height="34" rx="8" fill="#181B21" stroke="#2C313C" stroke-width="1.1" /><circle cx="16" cy="17" r="3.5" fill="#F05032" /><text x="27" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#EAE7E0">Git &amp; GitHub</text></g>
+      </g>
+    </g>
+  </g>
+
+  <rect x="2" y="56" width="54" height="104" fill="url(#fadeL)" />
+  <rect x="744" y="56" width="54" height="104" fill="url(#fadeR)" />
+</svg>

@@ -12,9 +12,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-v2-light.svg">
-    <img alt="Core Tech Stack" src="./assets/stack-v2-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v3-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-v3-light.svg">
+    <img alt="Core Tech Stack" src="./assets/stack-v3-dark.svg" width="100%">
   </picture>
 </div>
 
