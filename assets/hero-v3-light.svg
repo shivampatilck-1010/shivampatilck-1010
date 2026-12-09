@@ -1,55 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-label="Shivam Patil — Editorial Developer Profile">
   <style>
-    .bg { fill: #111214; stroke: #262930; stroke-width: 1.2; }
+    .bg { fill: #F6F4EF; stroke: #E2DDD3; stroke-width: 1.2; }
     .eyebrow {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 11.5px;
       letter-spacing: 1.5px;
-      fill: #9A968E;
+      fill: #6E6A63;
       font-weight: 600;
     }
     .tag {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 11px;
       letter-spacing: 1px;
-      fill: #7B776F;
+      fill: #8A857C;
     }
     .headline {
       font-family: "Times New Roman", Times, Georgia, serif;
       font-size: 45px;
       font-weight: 400;
       letter-spacing: -0.6px;
-      fill: #F3F1EC;
+      fill: #141413;
     }
     .italic-phrase {
       font-style: italic;
-      fill: #FAF8F4;
+      fill: #141413;
     }
     .body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
       font-size: 16.5px;
       font-weight: 400;
-      fill: #B4B0A8;
+      fill: #46443F;
     }
     .underline-base {
-      stroke: #E0603A;
+      stroke: #D9532F;
       stroke-width: 2.5;
       stroke-linecap: round;
-      opacity: 0.88;
+      opacity: 0.9;
     }
     .underline-sweep {
-      stroke: #FF9E7D;
+      stroke: #FF9472;
       stroke-width: 2.8;
       stroke-linecap: round;
       stroke-dasharray: 110 540;
       animation: sweepLine 3.6s ease-in-out infinite;
     }
-    .pulse-dot {
-      fill: #E0603A;
-      animation: pulseDot 2.2s ease-in-out infinite;
-    }
     .cursor-blink {
-      fill: #E0603A;
+      fill: #D9532F;
       animation: blinkCursor 1.1s steps(2, start) infinite;
     }
     .gentle-float {
@@ -60,10 +56,6 @@
       20% { opacity: 1; }
       80% { opacity: 1; }
       100% { stroke-dashoffset: -580; opacity: 0.2; }
-    }
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
     }
     @keyframes blinkCursor {
       0%, 49% { opacity: 1; }
@@ -77,13 +69,11 @@
 
   <rect class="bg" x="1" y="1" width="798" height="418" rx="14" />
 
-  <!-- Top editorial status bar -->
-  <circle class="pulse-dot" cx="48" cy="40" r="4" />
-  <text class="eyebrow" x="62" y="44">SHIVAM PATIL  ·  B.TECH CSE (AI &amp; ML)</text>
+  <g transform="translate(44,32)" fill="none" stroke="#D9532F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,4 6,8 2,12" /><line x1="8" y1="12" x2="14" y2="12" /></g>
+  <text class="eyebrow" x="68" y="44">SHIVAM PATIL  ·  B.TECH CSE (AI &amp; ML)</text>
   <text class="tag" x="756" y="44" text-anchor="end">LPU · INDIA</text>
-  <line x1="44" y1="62" x2="756" y2="62" stroke="#22252B" stroke-width="1" />
+  <line x1="44" y1="62" x2="756" y2="62" stroke="#E5E0D6" stroke-width="1" />
 
-  <!-- Editorial Serif Headline -->
   <g class="gentle-float">
     <text class="headline" x="44" y="118">Hi, I'm Shivam Patil — building</text>
     <text class="headline" x="44" y="170">
@@ -95,7 +85,6 @@
     <text class="headline" x="44" y="276">TypeScript, Python, and C++.<tspan class="cursor-blink">_</tspan></text>
   </g>
 
-  <!-- Clean Sans-Serif Body -->
   <text class="body" x="44" y="322">I'm a Computer Science Engineering student at Lovely Professional University</text>
   <text class="body" x="44" y="346">building developer tools and applied AI systems. From Cortex—a 16-language</text>
   <text class="body" x="44" y="370">cloud IDE with browser-local WebGPU AI—to multi-provider AI agents, OLS/NLP</text>

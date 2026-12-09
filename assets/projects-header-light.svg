@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 44" width="800" height="44" role="img" aria-label="Selected Projects and Contributions">
-  <circle cx="14" cy="22" r="3.5" fill="#D9532F" />
-  <text x="28" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.6" font-weight="600" fill="#6E6A63">SELECTED PROJECTS &amp; CONTRIBUTIONS</text>
-  <text x="794" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1" fill="#8A857C">7 FEATURED REPOSITORIES</text>
-  <line x1="6" y1="41" x2="794" y2="41" stroke="#E5E0D6" stroke-width="1" />
-</svg>

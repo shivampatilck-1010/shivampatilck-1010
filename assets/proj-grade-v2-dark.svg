@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 394 182" width="394" height="182" role="img" aria-label="Student Grade Predictor">
+  <rect x="1" y="1" width="392" height="180" rx="14" fill="#111214" stroke="#262930" stroke-width="1.2" />
+  <g transform="translate(24,19)" fill="none" stroke="#3776AB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,12 6,8 9,10.5 14,4.5" /><polyline points="10.5,4.5 14,4.5 14,8" /></g>
+  <text x="46" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.3" font-weight="600" fill="#9A968E">ML FROM SCRATCH</text>
+  <path d="M356 33 L365 24 M358 24 L365 24 L365 31" fill="none" stroke="#9A968E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+
+  <text x="26" y="68" font-family="'Times New Roman', Times, Georgia, serif" font-size="25" font-weight="400" letter-spacing="-0.3px" fill="#F3F1EC">Student Grade Predictor</text>
+  <text x="26" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.2" fill="#B4B0A8">Multivariable linear regression via closed-form</text>
+  <text x="26" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.2" fill="#B4B0A8">OLS Normal Equation (90.93% R² accuracy).</text>
+
+  <g transform="translate(26,136)"><rect width="65" height="26" rx="6" fill="#181B21" stroke="#2C313C" stroke-width="1" /><rect x="9" y="7" width="2.5" height="12" rx="1.25" fill="#3776AB" /><text x="18" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#EAE7E0">Python</text></g>
+  <g transform="translate(99,136)"><rect width="117" height="26" rx="6" fill="#181B21" stroke="#2C313C" stroke-width="1" /><rect x="9" y="7" width="2.5" height="12" rx="1.25" fill="#E0603A" /><text x="18" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#EAE7E0">OLS Regression</text></g>
+</svg>
