@@ -7,12 +7,8 @@
 </div>
 
 <p align="center">
-  <a href="https://shivampatilck-1010.github.io/portfolio-website/"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/shivampatil1"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:shivampatilcka@gmail.com"><b>Email</b></a>
+  <a href="https://shivampatilck-1010.github.io/portfolio-website/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-portfolio-light.svg"><img alt="Portfolio" src="./assets/link-portfolio-dark.svg" height="36"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/shivampatil1"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg"><img alt="LinkedIn" src="./assets/link-linkedin-dark.svg" height="36"></picture></a>&nbsp;&nbsp;<a href="mailto:shivampatilcka@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg"><img alt="Email" src="./assets/link-email-dark.svg" height="36"></picture></a>
 </p>
-
-<br/>
 
 <div align="center">
   <picture>
