@@ -1,14 +1,14 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="Shivam Patil — Profile Intro" src="./assets/hero-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-v2-light.svg">
+    <img alt="Shivam Patil — Profile Intro" src="./assets/hero-v2-dark.svg" width="100%">
   </picture>
 </div>
 
 <p align="center">
-  <a href="https://shivampatilck-1010.github.io/portfolio-website/"><b>Portfolio ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/shivampatil1"><b>LinkedIn ↗</b></a> &nbsp;·&nbsp;
+  <a href="https://shivampatilck-1010.github.io/portfolio-website/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/shivampatil1"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:shivampatilcka@gmail.com"><b>Email</b></a>
 </p>
 
@@ -16,9 +16,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-    <img alt="Core Tech Stack" src="./assets/stack-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-v2-light.svg">
+    <img alt="Core Tech Stack" src="./assets/stack-v2-dark.svg" width="100%">
   </picture>
 </div>
 
