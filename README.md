@@ -18,16 +18,28 @@
   </picture>
 </div>
 
----
+<br/>
 
-### Selected Projects & Contributions
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-header-light.svg">
+    <img alt="Selected Projects & Contributions" src="./assets/projects-header-dark.svg" width="100%">
+  </picture>
+</div>
 
-| Project | Summary | Tech |
-| :--- | :--- | :--- |
-| **[cortex-code-platform](https://github.com/shivampatilck-1010/cortex-code-platform)** | Full-stack cloud IDE (16 language runtimes, Monaco, step debugger), browser-local WebGPU AI (Qwen3.5), Yjs/WebRTC classrooms, and Win32/WebView2 lockdown kiosk. | `TypeScript` `Next.js 15` `React 19` `Cloudflare Workers` `D1` |
-| **[unified-ai-assistant](https://github.com/shivampatilck-1010/unified-ai-assistant)** | Multi-provider AI assistant and computer-use workspace with browser automation, document research, and review-first coding workflows. | `TypeScript` `Cloudflare Pages` `Docker` |
-| **[AI_Automated_Document-Verification](https://github.com/Aniketagr07/AI_Automated_Document-Verification)** | Collaborator on an automated AI document verification pipeline. | `Python` |
-| **[student-grade-predictor](https://github.com/shivampatilck-1010/student-grade-predictor)** | Multivariable linear regression engine built from scratch using the closed-form OLS Normal Equation (90.93% R² accuracy). | `Python` |
-| **[nlp-sentiment-emotion-analyzer](https://github.com/shivampatilck-1010/nlp-sentiment-emotion-analyzer)** | Rule-based sentiment and multi-emotion classifier with a 1,200+ weighted token lexicon, negation handling, and CLI + Web UI. | `Python` |
-| **[DSA-with-C-](https://github.com/shivampatilck-1010/DSA-with-C-)** | Structured C++ implementations of data structures, algorithms, and technical interview problems. | `C++` |
-| **[student-record-management-system](https://github.com/shivampatilck-1010/student-record-management-system)** | Flat-file academic database with multi-criteria sorting, weighted SGPA calculation, and CSV export. | `C++17` |
+<div align="center">
+  <a href="https://github.com/shivampatilck-1010/cortex-code-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-cortex-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-cortex-light.svg"><img alt="Cortex Universal Code Platform" src="./assets/proj-cortex-dark.svg" width="100%"></picture></a>
+</div>
+
+<p align="center">
+  <a href="https://github.com/shivampatilck-1010/unified-ai-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-unified-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-unified-light.svg"><img alt="Unified AI Assistant" src="./assets/proj-unified-dark.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/Aniketagr07/AI_Automated_Document-Verification"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-docverify-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-docverify-light.svg"><img alt="AI Document Verification" src="./assets/proj-docverify-dark.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/shivampatilck-1010/student-grade-predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-grade-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-grade-light.svg"><img alt="Student Grade Predictor" src="./assets/proj-grade-dark.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/shivampatilck-1010/nlp-sentiment-emotion-analyzer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-nlp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-nlp-light.svg"><img alt="NLP Sentiment Analyzer" src="./assets/proj-nlp-dark.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/shivampatilck-1010/DSA-with-C-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-dsa-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-dsa-light.svg"><img alt="DSA with C++" src="./assets/proj-dsa-dark.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/shivampatilck-1010/student-record-management-system"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-srms-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-srms-light.svg"><img alt="Student Record System" src="./assets/proj-srms-dark.svg" width="49%"></picture></a>
+</p>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 174" width="800" height="174" role="img" aria-label="Cortex Universal Code Platform">
+  <style>
+    .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+  <rect x="1" y="1" width="798" height="172" rx="14" fill="#111214" stroke="#262930" stroke-width="1.2" />
+  <circle class="pulse" cx="36" cy="30" r="3.5" fill="#E0603A" />
+  <text x="48" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4" font-weight="600" fill="#E0603A">FLAGSHIP  ·  CLOUD IDE &amp; EDGE SANDBOX</text>
+  <path d="M756 35 L766 25 M758 25 L766 25 L766 33" fill="none" stroke="#9A968E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+  <text x="32" y="72" font-family="'Times New Roman', Times, Georgia, serif" font-size="30" font-weight="400" letter-spacing="-0.3px" fill="#F3F1EC">Cortex Universal Code Platform</text>
+  <text x="32" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#B0ACA3">Full-stack cloud IDE with 16 language runtimes, Monaco step-debugging, browser-local WebGPU AI</text>
+  <text x="32" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#B0ACA3">(Qwen3.5), Yjs/WebRTC collaborative classrooms, and a native Win32/WebView2 lockdown kiosk.</text>
+
+  <g transform="translate(32,128)"><rect width="95" height="26" rx="6" fill="#181B21" stroke="#2C313C" stroke-width="1" /><circle cx="12" cy="13" r="3" fill="#3178C6" /><text x="21" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#EAE7E0">TypeScript</text></g>
+  <g transform="translate(135,128)"><rect width="95" height="26" rx="6" fill="#181B21" stroke="#2C313C" stroke-width="1" /><circle cx="12" cy="13" r="3" fill="#A8A49B" /><text x="21" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#EAE7E0">Next.js 15</text></g>
+  <g transform="translate(238,128)"><rect width="82" height="26" rx="6" fill="#181B21" stroke="#2C313C" stroke-width="1" /><circle cx="12" cy="13" r="3" fill="#61DAFB" /><text x="21" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#EAE7E0">React 19</text></g>
+  <g transform="translate(328,128)"><rect width="147" height="26" rx="6" fill="#181B21" stroke="#2C313C" stroke-width="1" /><circle cx="12" cy="13" r="3" fill="#F38020" /><text x="21" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#EAE7E0">Cloudflare Workers</text></g>
+  <g transform="translate(483,128)"><rect width="160" height="26" rx="6" fill="#181B21" stroke="#2C313C" stroke-width="1" /><circle cx="12" cy="13" r="3" fill="#E0603A" /><text x="21" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#EAE7E0">D1 &amp; Durable Objects</text></g>
+</svg>
